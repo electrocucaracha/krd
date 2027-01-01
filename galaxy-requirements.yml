@@ -17,7 +17,7 @@ roles:
   - name: andrewrothstein.kind
     version: v1.2.20
   - name: andrewrothstein.kubectl
-    version: v1.5.12
+    version: v1.5.13
 collections:
   - name: kubernetes.core
     version: 5.5.1
